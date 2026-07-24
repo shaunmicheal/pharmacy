@@ -1,0 +1,10 @@
+{
+  "symptoms": [
+    { "symptom": "headache", "pills": ["Paracetamol", "Brufen", "Painstop"] },
+    { "symptom": "fever", "pills": ["Paracetamol", "Ibuprofen", "Aspirin"] },
+    { "symptom": "cough", "pills": ["Benylin", "Robitussin", "Actifed"] },
+    { "symptom": "sore throat", "pills": ["Strepsils", "Paracetamol", "Panadol"] },
+    { "symptom": "flu", "pills": ["Paracetamol", "Ibuprofen", "Vitamin C"] },
+    { "symptom": "stomach ache", "pills": ["Buscopan", "Panado", "Gaviscon"] }
+  ]
+}
