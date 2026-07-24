@@ -6,7 +6,7 @@ function SymptomSearch() {
   const [result, setResult] = useState(null);
 
   useEffect(() => {
-    fetch("http://localhost:5000/symptoms")
+    fetch("http://localhost:3001/symptoms")
       .then((res) => res.json())
       .then((data) => setDatabase(data))
       .catch((err) => console.error("Failed to load database:", err));
@@ -25,12 +25,12 @@ function SymptomSearch() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
-      <div className="w-full max-w-md bg-white rounded-2xl shadow-md p-6">
-        <h2 className="text-2xl font-semibold text-gray-800 mb-1">
+    <div className="min-h-screen w-full bg-[url('./assets/back.webp')] bg-cover bg-center flex items-center justify-center p-4">
+      <div className="w-full max-w-md bg-white/20 backdrop-blur-lg border border-white/30 rounded-2xl shadow-xl p-6">
+        <h2 className="text-2xl font-semibold text-white mb-1 drop-shadow">
           Symptom Checker
         </h2>
-        <p className="text-gray-500 text-sm mb-6">
+        <p className="text-white/80 text-sm mb-6">
           Type a symptom to find matching medication.
         </p>
 
@@ -39,11 +39,11 @@ function SymptomSearch() {
             value={symptomInput}
             onChange={(e) => setSymptomInput(e.target.value)}
             placeholder="e.g. headache"
-            className="flex-1 border border-gray-300 rounded-lg px-3 py-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-400"
+            className="flex-1 bg-white/40 border border-white/40 rounded-lg px-3 py-2 text-gray-800 placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-white/60"
           />
           <button
             onClick={handleSearch}
-            className="bg-blue-600 hover:bg-blue-700 text-white font-medium px-4 py-2 rounded-lg transition-colors"
+            className="bg-blue-600/80 hover:bg-blue-600 text-white font-medium px-4 py-2 rounded-lg transition-colors backdrop-blur-sm"
           >
             Search
           </button>
@@ -54,7 +54,7 @@ function SymptomSearch() {
             {result.map((pill, index) => (
               <li
                 key={index}
-                className="bg-blue-50 text-blue-800 px-3 py-2 rounded-lg text-sm font-medium"
+                className="bg-white/30 text-white px-3 py-2 rounded-lg text-sm font-medium backdrop-blur-sm border border-white/20"
               >
                 {pill}
               </li>
