@@ -6,7 +6,7 @@ function SymptomSearch() {
   const [result, setResult] = useState(null);
 
   useEffect(() => {
-    fetch("http://localhost:3001/symptoms")
+    fetch("http://localhost:5000/symptoms")
       .then((res) => res.json())
       .then((data) => setDatabase(data))
       .catch((err) => console.error("Failed to load database:", err));
